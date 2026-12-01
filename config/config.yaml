@@ -307,7 +307,8 @@ display:
 #    配对项（如 Telegram token 和 chat_id）数量必须一致
 # ===============================================================
 notification:
-  enabled: true                       # 是否启用通知功能（true=启用, false=关闭）—— 总开关
+  enabled: false                      # 是否启用通知功能（true=启用, false=关闭）—— 总开关
+                                      # 2026-12-01 用户定：停 Telegram 新闻推送，采集与定时不变
                                       # 开启 schedule 后此项仍为总开关：false=永远不推送，true=由调度控制
 
   # 推送渠道配置
